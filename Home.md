@@ -1,6 +1,3 @@
-## Useful Information
-
-
 ### Blank API Documentation
 
 After downloading the API Documentation, you may need to Unblock the file in the File Properties: 
