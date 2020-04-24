@@ -1,4 +1,6 @@
-After downloading the API Documentation, you may need to Unblock the file in the File Properties: 
+If the contents of the API Documentation help file is blank, you may need to Unblock the file in the File Properties.
+
+To do this...
 
 ### Step 1: Enter the File's Properties:
 
